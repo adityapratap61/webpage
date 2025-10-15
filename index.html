@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My First Webpage</title>
+
+  <!-- CSS Styling -->
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(120deg, #74ebd5, #9face6);
+      color: #333;
+      text-align: center;
+    }
+
+    header {
+      background-color: #4a4ef0;
+      color: white;
+      padding: 20px 0;
+      font-size: 24px;
+    }
+
+    main {
+      margin-top: 40px;
+    }
+
+    button {
+      background-color: #4a4ef0;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #373be5;
+    }
+
+    footer {
+      margin-top: 60px;
+      padding: 10px;
+      background-color: #222;
+      color: #aaa;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    🌍 Welcome to My Webpage
+  </header>
+
+  <main>
+    <h1>Hello, World!</h1>
+    <p>This is my first webpage created with HTML, CSS, and JavaScript.</p>
+    <button onclick="showMessage()">Click Me</button>
+    <p id="output"></p>
+  </main>
+
+  <footer>
+    &copy; 2025 My Website | Created by Aditya
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    function showMessage() {
+      document.getElementById("output").innerText = "You clicked the button! 🎉";
+    }
+  </script>
+</body>
+</html>
